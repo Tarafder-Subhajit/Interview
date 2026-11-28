@@ -49,14 +49,14 @@ Without shebang, we need to specify the interpreter exclusively
 ```
 bash script.sh
 ```
-7.
+7. Hard link vs soft link
 8. Explain the Linux file hierarchy.
  https://linuxhandbook.com/linux-directory-structure/
-9.
+9. What Linux command mounts a filesystem?
 10. Explain file permissions in Linux.
 11. What is the difference between yum and rpm?
 12. What is a cron job? How do you schedule a job?
-13. 
+13. What Unix command lists all files larger than 1 GB?
 14. Explain different filtering commands: sed, awk, find, grep.
 15. Explain user management commands in Linux.
 16. How do you check permissions for a file?
@@ -65,10 +65,18 @@ bash script.sh
 19. Explain different networking commands in Linux.
 20. How do you check if a service port is open?
 21. How do you check the status of a service process?
-22. What are disk monitoring commands in Linux?
+22. What are disk monitoring, reads and write commands in Linux?
 23. How do you handle a corrupted file system? Explain the magic block error.
-24. What are different package management commands in Linux?
-25. How do you kill a particular process in Linux?
-26. How to search inside a file?
-27. How to check if a port is listening?
-28. Why we used shell script in linux?
+24. What is the process the first time you log in to a Linux machine?
+25. What are different package management commands in Linux?
+26. How do you kill a particular process in Linux? How do you inspect a running process on Linux?
+27. How to search inside a file?
+28. How to check if a port is listening?
+29. Why we used shell script in linux?
+30. What do you do when you cannot access a linux machine?
+31. Where do you store an SSH public key so a developer can log in to a server?
+32. Where does modern Linux store a user's password?
+33. What are the stages of the Linux boot process?
+34. How do you check the load on a Linux machine?
+35. Which directory stores Linux kernel logs?
+36. What are the states, or runlevels, of a Linux machine?
