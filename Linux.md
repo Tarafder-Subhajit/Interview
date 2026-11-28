@@ -30,8 +30,9 @@ systemctl --failed
 systemctl start nginx starts Nginx immediately, but does not guarantee it starts after reboot.  
 systemctl enable nginx configures Nginx to start automatically during boot, but may not start it immediately.  
 
-4. 
-5. 
+3. Can you restore lost pem file? if not then how can u access the instance?
+4. /Var is 90% full, what will be your next steps?
+5. Linux server is slow due to high CPU utilization. how to fix?
 6. What is a shebang line in a script?
 **Answer** A shebang line is the first line of a script that tells Linux or Unix which interpreter should execute it.  
 ```
@@ -48,10 +49,10 @@ Without shebang, we need to specify the interpreter exclusively
 ```
 bash script.sh
 ```
-
+7.
 8. Explain the Linux file hierarchy.
  https://linuxhandbook.com/linux-directory-structure/
-
+9.
 10. Explain file permissions in Linux.
 11. What is the difference between yum and rpm?
 12. What is a cron job? How do you schedule a job?
