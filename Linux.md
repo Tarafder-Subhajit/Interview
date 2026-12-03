@@ -38,8 +38,16 @@ However, we have three alternative methods:
 -> EBS Volume Method: Stop the instance, detach its root volume, attach it to another instance, update the authorized_keys file with a new public key, and reattach the volume.  
 In production, I would first try Session Manager because it avoids downtime.  
 5. /Var is 90% full, what will be your next steps?
-6. Linux server is slow due to high CPU utilization. how to fix?
-7. What is a shebang line in a script?
+**Answer** If /var is 90% full, I will:
+- Check disk usage using df -h.  
+- Identify large directories using du -sh /var/*.  
+- Find large files using find.  
+- Clean up unnecessary logs, cache, and temporary files safely.  
+- Check deleted files held by processes using lsof +L1.  
+- Verify disk space after cleanup.  
+- Prevent recurrence by configuring log rotation and disk monitoring.  
+7. Linux server is slow due to high CPU utilization. how to fix?
+8. What is a shebang line in a script?
 **Answer** A shebang line is the first line of a script that tells Linux or Unix which interpreter should execute it.  
 ```
 #!/bin/bash
