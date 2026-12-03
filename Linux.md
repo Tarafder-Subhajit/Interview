@@ -31,9 +31,15 @@ systemctl start nginx starts Nginx immediately, but does not guarantee it starts
 systemctl enable nginx configures Nginx to start automatically during boot, but may not start it immediately.  
 
 3. Can you restore lost pem file? if not then how can u access the instance?
-4. /Var is 90% full, what will be your next steps?
-5. Linux server is slow due to high CPU utilization. how to fix?
-6. What is a shebang line in a script?
+**Answer-** No, we cannot recover a lost PEM file because AWS does not allow us to download the private key again.  
+However, we have three alternative methods:  
+-> Session Manager: Access the instance without SSH keys if SSM is configured.  
+-> EC2 Instance Connect: Connect using a temporary SSH key if supported.  
+-> EBS Volume Method: Stop the instance, detach its root volume, attach it to another instance, update the authorized_keys file with a new public key, and reattach the volume.  
+In production, I would first try Session Manager because it avoids downtime.  
+5. /Var is 90% full, what will be your next steps?
+6. Linux server is slow due to high CPU utilization. how to fix?
+7. What is a shebang line in a script?
 **Answer** A shebang line is the first line of a script that tells Linux or Unix which interpreter should execute it.  
 ```
 #!/bin/bash
